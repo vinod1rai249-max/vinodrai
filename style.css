@@ -1061,89 +1061,161 @@ button, input, textarea {
 /* --- Certifications Section --- */
 .cert-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 1.75rem;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
 }
 
 .cert-card {
-  padding: 1.75rem;
+  padding: 2rem;
   display: flex;
   flex-direction: column;
+  justify-content: space-between;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-card);
+  background-color: var(--bg-surface);
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-normal);
+  position: relative;
 }
 
-.cert-card.featured-cert {
+.cert-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
   border-color: var(--color-primary);
-  background: linear-gradient(135deg, rgba(37, 99, 235, 0.05) 0%, rgba(124, 58, 237, 0.05) 100%);
 }
 
-.cert-header {
+.cert-card.cert-card-featured {
+  border-color: rgba(59, 130, 246, 0.4);
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.06) 0%, rgba(124, 58, 237, 0.06) 100%);
+}
+
+.cert-card-top {
   display: flex;
-  align-items: flex-start;
-  gap: 1rem;
-  margin-bottom: 1rem;
+  align-items: center;
+  gap: 1.125rem;
+  margin-bottom: 1.25rem;
 }
 
-.cert-icon-box {
-  font-size: 2rem;
-  line-height: 1;
+.cert-icon-wrapper {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  background: var(--color-primary-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
   flex-shrink: 0;
+  border: 1px solid var(--border-subtle);
 }
 
-.cert-meta {
+.cert-issuer-group {
   display: flex;
   flex-direction: column;
   gap: 0.25rem;
+  flex: 1;
 }
 
 .cert-issuer {
-  font-size: 0.8125rem;
-  font-weight: 600;
+  font-size: 0.84375rem;
+  font-weight: 700;
   color: var(--text-muted);
+  letter-spacing: 0.02em;
 }
 
 .cert-badge {
-  font-size: 0.6875rem;
+  font-size: 0.71875rem;
   font-weight: 700;
   text-transform: uppercase;
-  color: var(--color-primary);
-  background: var(--color-primary-light);
-  padding: 0.15rem 0.5rem;
+  letter-spacing: 0.05em;
+  padding: 0.2rem 0.625rem;
   border-radius: var(--radius-sm);
   align-self: flex-start;
 }
 
-.cert-badge.verified {
+.badge-active {
+  color: var(--color-accent-purple);
+  background: rgba(124, 58, 237, 0.14);
+}
+
+.badge-verified {
   color: var(--color-success);
   background: var(--color-success-bg);
 }
 
+.cert-card-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.25rem;
+}
+
 .cert-title {
   font-family: var(--font-heading);
-  font-size: 1.125rem;
+  font-size: 1.25rem;
   font-weight: 700;
   color: var(--text-main);
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.75rem;
+  line-height: 1.35;
 }
 
 .cert-desc {
-  font-size: 0.875rem;
+  font-size: 0.9375rem;
   color: var(--text-secondary);
-  line-height: 1.6;
-  margin-bottom: 1rem;
+  line-height: 1.65;
+  margin-bottom: 1.25rem;
 }
 
-.cert-footer {
+.cert-skill-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.375rem;
   margin-top: auto;
 }
 
+.pill-tag {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--color-primary-text);
+  background-color: var(--color-primary-light);
+  padding: 0.15rem 0.5rem;
+  border-radius: var(--radius-sm);
+}
+
+.cert-card-bottom {
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
 .cert-link {
-  font-size: 0.8125rem;
+  font-size: 0.875rem;
   font-weight: 600;
   color: var(--color-primary);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  transition: all var(--transition-fast);
 }
 
 .cert-link:hover {
   text-decoration: underline;
+  transform: translateX(2px);
+}
+
+.cert-status-text {
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+@media (max-width: 992px) {
+  .cert-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
 }
 
 /* --- Contact Section --- */
