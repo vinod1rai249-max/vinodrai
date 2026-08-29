@@ -376,159 +376,466 @@
       </div>
     </section>
 
-    <!-- Projects Section (Updated with Live Demos from Portfolip-App) -->
+    <!-- Projects Section (Updated with Live Demos & Recent Repositories) -->
     <section class="section projects-section" id="projects">
       <div class="container">
         <div class="section-header">
           <span class="section-eyebrow">Featured Work</span>
-          <h2 class="section-title">Production Systems & AI Projects</h2>
-          <p class="section-subtitle">Real-world intelligent agents, security control planes, and RAG applications with live deployments.</p>
+          <h2 class="section-title">Production Systems & AI Engineering Projects</h2>
+          <p class="section-subtitle">Real-world autonomous agents, enterprise RAG architectures, LLMOps gateways, and healthcare AI platforms with verified codebases.</p>
         </div>
 
         <!-- Project Filter Buttons -->
         <div class="filter-nav" role="tablist" aria-label="Project filter categories">
-          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Projects</button>
-          <button class="filter-btn" data-filter="agents" role="tab" aria-selected="false">AI Agents</button>
-          <button class="filter-btn" data-filter="rag" role="tab" aria-selected="false">RAG & LLMs</button>
-          <button class="filter-btn" data-filter="health" role="tab" aria-selected="false">Healthcare & Security</button>
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Projects (14)</button>
+          <button class="filter-btn" data-filter="agents" role="tab" aria-selected="false">AI Agents & Multi-Agent</button>
+          <button class="filter-btn" data-filter="rag" role="tab" aria-selected="false">RAG & LLMOps</button>
+          <button class="filter-btn" data-filter="health" role="tab" aria-selected="false">Healthcare AI & Clinical</button>
+          <button class="filter-btn" data-filter="enterprise" role="tab" aria-selected="false">Enterprise & Applied ML</button>
         </div>
 
         <!-- Project Cards Grid -->
         <div class="projects-grid" id="projects-grid">
 
-          <!-- Project 1: AI Incident Debugging Agent (ADPO) -->
+          <!-- Project 1: VeriResearch — Verification-First Deep Research Agent -->
           <article class="project-card" data-category="agents">
             <div class="project-card-header">
-              <span class="project-category-badge badge-ai">Autonomous Agent</span>
+              <span class="project-category-badge badge-ai">Deterministic Verifier</span>
               <div class="project-links-top">
-                <a href="https://github.com/vinod1rai249-max/ai-incident-debugging-agent" target="_blank" rel="noopener noreferrer" class="icon-link" title="GitHub Repository" aria-label="GitHub Repository">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                </a>
-                <a href="https://adpo-dashboard-6kwsju4cmq-uc.a.run.app/" target="_blank" rel="noopener noreferrer" class="icon-link live-link" title="Live Demo" aria-label="Live Demo">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-                </a>
+                <a href="https://github.com/vinod1rai249-max/veriresearch" target="_blank" rel="noopener noreferrer" class="icon-link" title="GitHub Repository" aria-label="GitHub Repository"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
               </div>
             </div>
             <div class="project-card-body">
-              <h3 class="project-title">AI Incident Debugging Agent (ADPO)</h3>
+              <h3 class="project-title">VeriResearch — Verification-First Deep Research Agent</h3>
               <p class="project-desc">
-                An intelligent automation system with a complex Mixture of Agents (MoA) pipeline that parses system crash logs and autonomously suggests verified root causes and code fixes.
+                An autonomous deep-research agent designed to eliminate citation hallucinations (which plague 3–13% of frontier research models). Crawls live web sources, extracts grounded passages, and compiles structured dossiers where every factual assertion is verified against verbatim hash-verified receipts with contradiction mapping.
               </p>
               <div class="project-highlights">
-                <span class="feat-pill">🤖 Mixture of Agents</span>
-                <span class="feat-pill">⚡ ~80% Debug Uplift</span>
+                <span class="feat-pill">🔍 Hash-Receipt Verifier</span>
+                <span class="feat-pill">⚖️ Contradiction Mapping</span>
+                <span class="feat-pill">🌐 Live Web Ingestion</span>
               </div>
             </div>
             <div class="project-card-footer">
               <div class="tech-stack-pills">
                 <span class="tech-tag">Python</span>
                 <span class="tech-tag">FastAPI</span>
-                <span class="tech-tag">GenAI</span>
-                <span class="tech-tag">Cloud Run</span>
+                <span class="tech-tag">Deterministic AI</span>
+                <span class="tech-tag">Web Scraping</span>
+                <span class="tech-tag">GPT-4o / Gemini</span>
               </div>
-              <a href="https://adpo-dashboard-6kwsju4cmq-uc.a.run.app/" target="_blank" rel="noopener noreferrer" class="project-action-btn">Live Demo &rarr;</a>
+              <a href="https://github.com/vinod1rai249-max/veriresearch" target="_blank" rel="noopener noreferrer" class="project-action-btn">View Code &rarr;</a>
             </div>
           </article>
 
-          <!-- Project 2: AI Security Control Plane -->
-          <article class="project-card" data-category="health">
+          <!-- Project 2: Multimodal RAG Platform — Production-Ready Enterprise Architecture -->
+          <article class="project-card" data-category="rag">
             <div class="project-card-header">
-              <span class="project-category-badge badge-cloud">Security & GenAI</span>
+              <span class="project-category-badge badge-rag">Production RAG & Vision</span>
               <div class="project-links-top">
-                <a href="https://github.com/vinod1rai249-max" target="_blank" rel="noopener noreferrer" class="icon-link" title="GitHub Repository" aria-label="GitHub Repository">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                </a>
-                <a href="https://ai-security-control-plane-kfodtopox8ax6hfpvsousz.streamlit.app/" target="_blank" rel="noopener noreferrer" class="icon-link live-link" title="Live Demo" aria-label="Live Demo">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-                </a>
+                <a href="https://github.com/vinod1rai249-max/multimodal-rag-platform-prod-ready" target="_blank" rel="noopener noreferrer" class="icon-link" title="GitHub Repository" aria-label="GitHub Repository"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
               </div>
             </div>
             <div class="project-card-body">
-              <h3 class="project-title">AI Security Control Plane</h3>
+              <h3 class="project-title">Multimodal RAG Platform — Production-Ready Enterprise Architecture</h3>
               <p class="project-desc">
-                A comprehensive control plane for managing and monitoring enterprise AI system security, enforcing safety policies, guardrails, and auditing GenAI pipelines in real time.
+                A production-hardened Multimodal RAG platform engineered to parse and index complex enterprise PDFs, financial slide decks, diagrams, and tables. Combines vision-based captioning, ColPali-inspired embedding extraction, dense vector search (Qdrant), BM25 keyword matching with Reciprocal Rank Fusion (RRF), and cross-encoder reranking.
               </p>
               <div class="project-highlights">
-                <span class="feat-pill">🛡️ AI Guardrails</span>
-                <span class="feat-pill">🔍 Audit Stream</span>
+                <span class="feat-pill">📊 Vision-Captioning (Charts/Tables)</span>
+                <span class="feat-pill">⚡ Hybrid RRF Dense+BM25</span>
+                <span class="feat-pill">🛡️ Multi-Tenant Auth & Storage</span>
               </div>
             </div>
             <div class="project-card-footer">
               <div class="tech-stack-pills">
                 <span class="tech-tag">Python</span>
+                <span class="tech-tag">FastAPI</span>
+                <span class="tech-tag">Qdrant</span>
+                <span class="tech-tag">Vision LLMs</span>
+                <span class="tech-tag">RRF Reranker</span>
+                <span class="tech-tag">Docker</span>
+              </div>
+              <a href="https://github.com/vinod1rai249-max/multimodal-rag-platform-prod-ready" target="_blank" rel="noopener noreferrer" class="project-action-btn">View Code &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Project 3: Order-to-Cash AI — Healthcare Claim Denial Reduction & Revenue Recovery -->
+          <article class="project-card" data-category="health">
+            <div class="project-card-header">
+              <span class="project-category-badge badge-health">Healthcare Revenue AI</span>
+              <div class="project-links-top">
+                <a href="https://github.com/vinod1rai249-max/order-to-cash-denial-reduction" target="_blank" rel="noopener noreferrer" class="icon-link" title="GitHub Repository" aria-label="GitHub Repository"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-title">Order-to-Cash AI — Healthcare Claim Denial Reduction & Revenue Recovery</h3>
+              <p class="project-desc">
+                A stateful multi-agent system orchestrating 3 autonomous AI agents across 7 critical revenue cycle stages. Preempts claim rejections by inferring ICD-10 codes from clinical notes, forecasts denial risk via BigQuery ML, and automatically drafts legal-grade medical necessity appeal letters citing insurer policies using Gemini 2.5 and Vertex AI RAG.
+              </p>
+              <div class="project-highlights">
+                <span class="feat-pill">🏥 3 Agents Across 7 Stages</span>
+                <span class="feat-pill">📑 Policy-Grounded Appeals</span>
+                <span class="feat-pill">📈 BigQuery ML Risk Scoring</span>
+              </div>
+            </div>
+            <div class="project-card-footer">
+              <div class="tech-stack-pills">
+                <span class="tech-tag">LangGraph</span>
+                <span class="tech-tag">Gemini 2.5</span>
+                <span class="tech-tag">Vertex AI RAG</span>
+                <span class="tech-tag">BigQuery ML</span>
+                <span class="tech-tag">FastAPI</span>
                 <span class="tech-tag">Streamlit</span>
-                <span class="tech-tag">AI Safety</span>
-                <span class="tech-tag">Policy Engine</span>
+              </div>
+              <a href="https://github.com/vinod1rai249-max/order-to-cash-denial-reduction" target="_blank" rel="noopener noreferrer" class="project-action-btn">View Code &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Project 4: AI Incident Debugging Agent (ADPO) -->
+          <article class="project-card" data-category="agents">
+            <div class="project-card-header">
+              <span class="project-category-badge badge-ai">Autonomous Agent</span>
+              <div class="project-links-top">
+                <a href="https://github.com/vinod1rai249-max/ai-incident-debugging-agent" target="_blank" rel="noopener noreferrer" class="icon-link" title="GitHub Repository" aria-label="GitHub Repository"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
+                <a href="https://adpo-dashboard-6kwsju4cmq-uc.a.run.app/" target="_blank" rel="noopener noreferrer" class="icon-link live-link" title="Live Demo" aria-label="Live Demo"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-title">AI Incident Debugging Agent (ADPO)</h3>
+              <p class="project-desc">
+                An enterprise triage and automated incident remediation platform leveraging a Mixture of Agents (MoA) architecture. Analyzes distributed application crash logs and runtime telemetry, automatically isolates verified root causes, and recommends tested code patches and remediation runbooks.
+              </p>
+              <div class="project-highlights">
+                <span class="feat-pill">🤖 Mixture of Agents (MoA)</span>
+                <span class="feat-pill">⚡ ~80% MTTR Reduction</span>
+                <span class="feat-pill">🚀 Deployed on Cloud Run</span>
+              </div>
+            </div>
+            <div class="project-card-footer">
+              <div class="tech-stack-pills">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">FastAPI</span>
+                <span class="tech-tag">Mixture of Agents</span>
+                <span class="tech-tag">GCP Cloud Run</span>
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Docker</span>
+              </div>
+              <a href="https://adpo-dashboard-6kwsju4cmq-uc.a.run.app/" target="_blank" rel="noopener noreferrer" class="project-action-btn">Live Demo &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Project 5: Vectorless RAG — High-Precision Notes Q&A Engine -->
+          <article class="project-card" data-category="rag">
+            <div class="project-card-header">
+              <span class="project-category-badge badge-rag">Vectorless RAG</span>
+              <div class="project-links-top">
+                <a href="https://github.com/vinod1rai249-max/vectorless-rag-practice" target="_blank" rel="noopener noreferrer" class="icon-link" title="GitHub Repository" aria-label="GitHub Repository"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-title">Vectorless RAG — High-Precision Notes Q&A Engine</h3>
+              <p class="project-desc">
+                An innovative, zero-vector-database RAG pipeline delivering high-precision Q&A over complex study notes and PDFs. Leverages BM25 keyword search with algorithmic stemming, LLM query expansion, and Claude vision OCR for handwritten notes—providing 100% deterministic page attribution with zero embedding cost.
+              </p>
+              <div class="project-highlights">
+                <span class="feat-pill">🎯 Zero-Vector-DB Overhead</span>
+                <span class="feat-pill">📝 Claude Vision OCR</span>
+                <span class="feat-pill">🔍 BM25 + Query Expansion</span>
+              </div>
+            </div>
+            <div class="project-card-footer">
+              <div class="tech-stack-pills">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">BM25</span>
+                <span class="tech-tag">Anthropic Claude Vision</span>
+                <span class="tech-tag">Gradio</span>
+                <span class="tech-tag">Jupyter</span>
+              </div>
+              <a href="https://github.com/vinod1rai249-max/vectorless-rag-practice" target="_blank" rel="noopener noreferrer" class="project-action-btn">View Code &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Project 6: Portkey LLM Gateway — Enterprise Multi-Provider Control Plane -->
+          <article class="project-card" data-category="enterprise">
+            <div class="project-card-header">
+              <span class="project-category-badge badge-cloud">Enterprise LLMOps</span>
+              <div class="project-links-top">
+                <a href="https://github.com/vinod1rai249-max/llm-gateway-portkey-python" target="_blank" rel="noopener noreferrer" class="icon-link" title="GitHub Repository" aria-label="GitHub Repository"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-title">Portkey LLM Gateway — Enterprise Multi-Provider Control Plane</h3>
+              <p class="project-desc">
+                A resilient, production-ready LLM gateway architecture integrating Portkey AI, OpenAI, Groq, and custom fallback chains. Implements automated multi-provider failover on 429 rate limits, semantic response caching (reducing latency by up to 97%), granular token cost attribution, and enterprise virtual key governance.
+              </p>
+              <div class="project-highlights">
+                <span class="feat-pill">⚡ 97% Latency Reduction</span>
+                <span class="feat-pill">🔄 Multi-Provider Failover</span>
+                <span class="feat-pill">💰 Granular Cost Attribution</span>
+              </div>
+            </div>
+            <div class="project-card-footer">
+              <div class="tech-stack-pills">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Portkey AI Gateway</span>
+                <span class="tech-tag">OpenAI</span>
+                <span class="tech-tag">Groq (Llama 3.3)</span>
+                <span class="tech-tag">Gradio</span>
+                <span class="tech-tag">Asyncio</span>
+              </div>
+              <a href="https://github.com/vinod1rai249-max/llm-gateway-portkey-python" target="_blank" rel="noopener noreferrer" class="project-action-btn">View Code &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Project 7: TrialMatch AI (Trial-Sync) — Agentic Clinical Trial Pre-Screening -->
+          <article class="project-card" data-category="health">
+            <div class="project-card-header">
+              <span class="project-category-badge badge-health">Clinical Trial AI</span>
+              <div class="project-links-top">
+                <a href="https://github.com/vinod1rai249-max/trial-sync" target="_blank" rel="noopener noreferrer" class="icon-link" title="GitHub Repository" aria-label="GitHub Repository"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-title">TrialMatch AI (Trial-Sync) — Agentic Clinical Trial Pre-Screening</h3>
+              <p class="project-desc">
+                An enterprise agentic pre-screening system designed to solve the '40-page protocol manual' clinical trial bottleneck. Executes automated patient PHI de-identification, parses complex inclusion/exclusion criteria against electronic health records via LangGraph, matches hospital sites, and produces coordinator explanation dossiers.
+              </p>
+              <div class="project-highlights">
+                <span class="feat-pill">🧬 LangGraph Protocol Auditing</span>
+                <span class="feat-pill">🔒 Automated PHI De-ID</span>
+                <span class="feat-pill">⏱️ Weeks → Seconds Screening</span>
+              </div>
+            </div>
+            <div class="project-card-footer">
+              <div class="tech-stack-pills">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">LangGraph</span>
+                <span class="tech-tag">Gemini / Claude</span>
+                <span class="tech-tag">Medical NLP</span>
+                <span class="tech-tag">Streamlit</span>
+              </div>
+              <a href="https://github.com/vinod1rai249-max/trial-sync" target="_blank" rel="noopener noreferrer" class="project-action-btn">View Code &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Project 8: SmartReco — Agentic Behavioral Recommendation Engine -->
+          <article class="project-card" data-category="agents">
+            <div class="project-card-header">
+              <span class="project-category-badge badge-ai">Agentic Recommender</span>
+              <div class="project-links-top">
+                <a href="https://github.com/vinod1rai249-max/smartreco-hackathon" target="_blank" rel="noopener noreferrer" class="icon-link" title="GitHub Repository" aria-label="GitHub Repository"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-title">SmartReco — Agentic Behavioral Recommendation Engine</h3>
+              <p class="project-desc">
+                A real-time behavioral recommendation agent built for online course marketplaces. The backend agent continuously tracks user browsing actions, reasons over learning intent using LLM inference, retrieves catalog-grounded courses from ChromaDB vector stores, and generates persuasive personalized course pathways.
+              </p>
+              <div class="project-highlights">
+                <span class="feat-pill">🧠 Intent & Behavioral Reasoning</span>
+                <span class="feat-pill">🔄 Live Journey Refresh</span>
+                <span class="feat-pill">🎯 ChromaDB Vector Catalog</span>
+              </div>
+            </div>
+            <div class="project-card-footer">
+              <div class="tech-stack-pills">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">FastAPI</span>
+                <span class="tech-tag">ChromaDB</span>
+                <span class="tech-tag">Mesh API / LLMs</span>
+                <span class="tech-tag">Uvicorn</span>
+              </div>
+              <a href="https://github.com/vinod1rai249-max/smartreco-hackathon" target="_blank" rel="noopener noreferrer" class="project-action-btn">View Code &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Project 9: Clinova AI — Unified Multimodal Clinical Intelligence Layer -->
+          <article class="project-card" data-category="health">
+            <div class="project-card-header">
+              <span class="project-category-badge badge-health">Clinical SaaS</span>
+              <div class="project-links-top">
+                <a href="https://github.com/vinod1rai249-max/multimodel-healthcare-intelligence-ai" target="_blank" rel="noopener noreferrer" class="icon-link" title="GitHub Repository" aria-label="GitHub Repository"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-title">Clinova AI — Unified Multimodal Clinical Intelligence Layer</h3>
+              <p class="project-desc">
+                A multi-tenant clinical intelligence SaaS platform delivering safe, grounded medical reasoning. Integrates AWS Bedrock Knowledge Bases for evidence-anchored RAG, LangGraph multi-agent orchestration (Intake, Retrieval, Validation, Audit), Bedrock Guardrails for PHI redaction, and Human-in-the-Loop review queues.
+              </p>
+              <div class="project-highlights">
+                <span class="feat-pill">🛡️ Bedrock Guardrails & HITL</span>
+                <span class="feat-pill">🔗 LangGraph Multi-Agent</span>
+                <span class="feat-pill">📈 Prometheus Observability</span>
+              </div>
+            </div>
+            <div class="project-card-footer">
+              <div class="tech-stack-pills">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">FastAPI</span>
+                <span class="tech-tag">AWS Bedrock</span>
+                <span class="tech-tag">LangGraph</span>
+                <span class="tech-tag">Next.js 14</span>
+                <span class="tech-tag">PostgreSQL</span>
+              </div>
+              <a href="https://github.com/vinod1rai249-max/multimodel-healthcare-intelligence-ai" target="_blank" rel="noopener noreferrer" class="project-action-btn">View Code &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Project 10: AI Security Control Plane & Guardrail System -->
+          <article class="project-card" data-category="enterprise">
+            <div class="project-card-header">
+              <span class="project-category-badge badge-cloud">AI Security</span>
+              <div class="project-links-top">
+                <a href="https://github.com/vinod1rai249-max/ai-security-control-plane" target="_blank" rel="noopener noreferrer" class="icon-link" title="GitHub Repository" aria-label="GitHub Repository"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
+                <a href="https://ai-security-control-plane-kfodtopox8ax6hfpvsousz.streamlit.app/" target="_blank" rel="noopener noreferrer" class="icon-link live-link" title="Live Demo" aria-label="Live Demo"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-title">AI Security Control Plane & Guardrail System</h3>
+              <p class="project-desc">
+                A deterministic security control plane that safeguards enterprise LLM inputs and outputs in real time. Enforces deterministic pre-checks, prompt injection defense, PII/PHI redaction, hallucination scoring, and generates real-time immutable audit streams for governance and compliance.
+              </p>
+              <div class="project-highlights">
+                <span class="feat-pill">🛡️ Deterministic Guardrails</span>
+                <span class="feat-pill">🔍 Jailbreak & Injection Defense</span>
+                <span class="feat-pill">📊 Real-Time Compliance Audit</span>
+              </div>
+            </div>
+            <div class="project-card-footer">
+              <div class="tech-stack-pills">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">FastAPI</span>
+                <span class="tech-tag">Streamlit</span>
+                <span class="tech-tag">Docker Compose</span>
+                <span class="tech-tag">OpenAI / OpenRouter</span>
               </div>
               <a href="https://ai-security-control-plane-kfodtopox8ax6hfpvsousz.streamlit.app/" target="_blank" rel="noopener noreferrer" class="project-action-btn">Live Demo &rarr;</a>
             </div>
           </article>
 
-          <!-- Project 3: ADPO Health Agent Dashboard -->
-          <article class="project-card" data-category="health">
+          <!-- Project 11: AgentCare — Multi-Agent Healthcare Coordination System -->
+          <article class="project-card" data-category="agents">
             <div class="project-card-header">
-              <span class="project-category-badge badge-web">Healthcare AI</span>
+              <span class="project-category-badge badge-ai">Multi-Agent System</span>
               <div class="project-links-top">
-                <a href="https://github.com/vinod1rai249-max" target="_blank" rel="noopener noreferrer" class="icon-link" title="GitHub Repository" aria-label="GitHub Repository">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                </a>
-                <a href="https://adpo-health-agent-dashboard.vercel.app/" target="_blank" rel="noopener noreferrer" class="icon-link live-link" title="Live Demo" aria-label="Live Demo">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-                </a>
+                <a href="https://github.com/vinod1rai249-max/agentcare-navigator-2026" target="_blank" rel="noopener noreferrer" class="icon-link" title="GitHub Repository" aria-label="GitHub Repository"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
               </div>
             </div>
             <div class="project-card-body">
-              <h3 class="project-title">ADPO Health Agent Dashboard</h3>
+              <h3 class="project-title">AgentCare — Multi-Agent Healthcare Coordination System</h3>
               <p class="project-desc">
-                A comprehensive health agent dashboard for real-time monitoring, diagnostic telemetry, and proactive alert triage, engineered on modern React and TypeScript.
+                A healthcare administrative coordination platform orchestrating 6 distinct agents via a stateful LangGraph machine: Coordinator, Department Routing, Safety Gate, Appointment, Document, and Follow-up Agents. Automates patient appointment booking and document intake with strict clinical safety boundaries.
               </p>
               <div class="project-highlights">
-                <span class="feat-pill">🩺 Diagnostics Triage</span>
-                <span class="feat-pill">📊 Real-Time Telemetry</span>
+                <span class="feat-pill">🤖 6 Specialized LangGraph Agents</span>
+                <span class="feat-pill">🔒 Strict Non-Clinical Safety Gate</span>
+                <span class="feat-pill">💾 Persistent State Machine</span>
+              </div>
+            </div>
+            <div class="project-card-footer">
+              <div class="tech-stack-pills">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">LangGraph</span>
+                <span class="tech-tag">FastAPI</span>
+                <span class="tech-tag">SQLite / PostgreSQL</span>
+                <span class="tech-tag">Streamlit</span>
+              </div>
+              <a href="https://github.com/vinod1rai249-max/agentcare-navigator-2026" target="_blank" rel="noopener noreferrer" class="project-action-btn">View Code &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Project 12: Two-Stage Loan Approval ML Engine (Classifier + Regressor) -->
+          <article class="project-card" data-category="enterprise">
+            <div class="project-card-header">
+              <span class="project-category-badge badge-ml">Applied ML</span>
+              <div class="project-links-top">
+                <a href="https://github.com/vinod1rai249-max/loan-approval-ml" target="_blank" rel="noopener noreferrer" class="icon-link" title="GitHub Repository" aria-label="GitHub Repository"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-title">Two-Stage Loan Approval ML Engine (Classifier + Regressor)</h3>
+              <p class="project-desc">
+                An end-to-end financial intelligence machine learning application featuring a dual-stage pipeline: Stage 1 performs binary classification to determine loan approval feasibility, while Stage 2 executes regression to predict optimal sanctioned loan amounts with SHAP feature explainability.
+              </p>
+              <div class="project-highlights">
+                <span class="feat-pill">⚙️ Dual-Stage (Classify → Regress)</span>
+                <span class="feat-pill">🌐 Decoupled Streamlit + FastAPI</span>
+                <span class="feat-pill">📊 SHAP Model Explainability</span>
+              </div>
+            </div>
+            <div class="project-card-footer">
+              <div class="tech-stack-pills">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Scikit-Learn</span>
+                <span class="tech-tag">XGBoost</span>
+                <span class="tech-tag">FastAPI (Cloud Run)</span>
+                <span class="tech-tag">Streamlit Cloud</span>
+              </div>
+              <a href="https://github.com/vinod1rai249-max/loan-approval-ml" target="_blank" rel="noopener noreferrer" class="project-action-btn">View Code &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Project 13: Diabetes FAQ Assistant — Domain LLM Fine-Tuning (SFT + DPO) -->
+          <article class="project-card" data-category="enterprise">
+            <div class="project-card-header">
+              <span class="project-category-badge badge-ml">LLM Fine-Tuning</span>
+              <div class="project-links-top">
+                <a href="https://github.com/vinod1rai249-max/domain-ai-assistant-finetuning" target="_blank" rel="noopener noreferrer" class="icon-link" title="GitHub Repository" aria-label="GitHub Repository"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-title">Diabetes FAQ Assistant — Domain LLM Fine-Tuning (SFT + DPO)</h3>
+              <p class="project-desc">
+                A specialized healthcare LLM fine-tuning project utilizing a 3-stage adaptation pipeline: non-instruction domain pre-training, Supervised Fine-Tuning (SFT), and Direct Preference Optimization (DPO) alignment with Unsloth and LoRA for accurate, empathetic diabetes patient communication.
+              </p>
+              <div class="project-highlights">
+                <span class="feat-pill">🎯 3-Stage: Domain → SFT → DPO</span>
+                <span class="feat-pill">⚡ LoRA / QLoRA with Unsloth</span>
+                <span class="feat-pill">🩺 Medical Safety & Tone Tuning</span>
+              </div>
+            </div>
+            <div class="project-card-footer">
+              <div class="tech-stack-pills">
+                <span class="tech-tag">PyTorch</span>
+                <span class="tech-tag">Unsloth</span>
+                <span class="tech-tag">Hugging Face Transformers</span>
+                <span class="tech-tag">LoRA</span>
+                <span class="tech-tag">Jupyter</span>
+              </div>
+              <a href="https://github.com/vinod1rai249-max/domain-ai-assistant-finetuning" target="_blank" rel="noopener noreferrer" class="project-action-btn">View Code &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Project 14: ADPO Health Agent Dashboard (Live Telemetry UI) -->
+          <article class="project-card" data-category="health">
+            <div class="project-card-header">
+              <span class="project-category-badge badge-health">Healthcare Telemetry</span>
+              <div class="project-links-top">
+                <a href="https://github.com/vinod1rai249-max/ADPO-health-Agent-Dashboard" target="_blank" rel="noopener noreferrer" class="icon-link" title="GitHub Repository" aria-label="GitHub Repository"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
+                <a href="https://adpo-health-agent-dashboard.vercel.app/" target="_blank" rel="noopener noreferrer" class="icon-link live-link" title="Live Demo" aria-label="Live Demo"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-title">ADPO Health Agent Dashboard (Live Telemetry UI)</h3>
+              <p class="project-desc">
+                A modern healthcare telemetry dashboard built with React and TypeScript, providing clinicians and engineering teams with real-time diagnostic stream visualization, patient alert triage, and reflex testing status.
+              </p>
+              <div class="project-highlights">
+                <span class="feat-pill">📊 Real-Time Telemetry Streams</span>
+                <span class="feat-pill">⚡ Modern Responsive UI</span>
+                <span class="feat-pill">🚀 Live Deployment on Vercel</span>
               </div>
             </div>
             <div class="project-card-footer">
               <div class="tech-stack-pills">
                 <span class="tech-tag">TypeScript</span>
                 <span class="tech-tag">React</span>
-                <span class="tech-tag">Healthcare AI</span>
+                <span class="tech-tag">Tailwind CSS</span>
                 <span class="tech-tag">Vercel</span>
+                <span class="tech-tag">WebSockets</span>
               </div>
               <a href="https://adpo-health-agent-dashboard.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-action-btn">Live Demo &rarr;</a>
-            </div>
-          </article>
-
-          <!-- Project 4: RAG Document Chat Bot -->
-          <article class="project-card" data-category="rag">
-            <div class="project-card-header">
-              <span class="project-category-badge badge-ai">RAG & Retrieval</span>
-              <div class="project-links-top">
-                <a href="https://github.com/vinod1rai249-max/document_chat_bot" target="_blank" rel="noopener noreferrer" class="icon-link" title="GitHub Repository" aria-label="GitHub Repository">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                </a>
-                <a href="https://document-chat-bot-vinod.streamlit.app" target="_blank" rel="noopener noreferrer" class="icon-link live-link" title="Live Demo" aria-label="Live Demo">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-                </a>
-              </div>
-            </div>
-            <div class="project-card-body">
-              <h3 class="project-title">RAG Document Chat Bot</h3>
-              <p class="project-desc">
-                An interactive AI application acting as an intelligent conversational layer over enterprise documents for rapid contextual question answering and vector search retrieval.
-              </p>
-              <div class="project-highlights">
-                <span class="feat-pill">📚 Document Intelligence</span>
-                <span class="feat-pill">⚡ High Accuracy</span>
-              </div>
-            </div>
-            <div class="project-card-footer">
-              <div class="tech-stack-pills">
-                <span class="tech-tag">Python</span>
-                <span class="tech-tag">Streamlit</span>
-                <span class="tech-tag">LangChain</span>
-                <span class="tech-tag">Pinecone</span>
-              </div>
-              <a href="https://document-chat-bot-vinod.streamlit.app" target="_blank" rel="noopener noreferrer" class="project-action-btn">Live Demo &rarr;</a>
             </div>
           </article>
 
